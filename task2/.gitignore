@@ -1,0 +1,29 @@
+# ===== 编译产物（不传）=====
+Debug/
+Release/
+build/
+*.o
+*.d
+*.dep
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.list
+*.su
+*.crf
+*.wrn
+*.iex
+*.htm
+
+# ===== IDE 临时文件 =====
+.settings/
+.cache/
+*.launch
+*.prefs
+.metadata/
+
+# ===== 系统/编辑器残留 =====
+.DS_Store
+Thumbs.db
